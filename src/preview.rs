@@ -222,7 +222,7 @@ pub fn pretty_print_xml(xml: &str) -> io::Result<String> {
         MAX_XML_PREVIEW_BYTES,
         "formatted XML preview",
     );
-    let mut writer = Writer::new_with_indent(&mut output, b' ', 2);
+    let mut writer = Writer::new_with_indent(&mut output, ' ', 2);
     let mut buffer = Vec::new();
     // Whether the last event was a start tag whose end tag has not been written
     // yet. The indenting writer would put a line break between `<a>` and `</a>`.
